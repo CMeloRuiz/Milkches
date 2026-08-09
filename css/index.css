@@ -1,0 +1,353 @@
+.hero-wrapper {
+    background-color: #002c88;
+    padding: 100px 100px 0;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-left {
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero-left h1 {
+    color: #fff;
+    font-size: 68px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-left p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.products-btn,
+.contact-btn {
+    padding: 16px 36px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.products-btn {
+    background: #fff;
+    color: #0B2179;
+    border: none;
+}
+
+.contact-btn {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.hero-right img {
+    width: 100%;
+    max-width: 650px;
+    animation:
+        heroImage .9s ease-out forwards,
+        floating 5s ease-in-out infinite 1s;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Sobre Nosotros */
+
+.about-us-wrapper {
+    background-image: url('../assets/images/about-us-bg-6.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    padding: 150px 100px 50px;
+    display: flex;
+    align-items: center;
+}
+
+.about-us-content {
+    max-width: 50vw;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.about-us-content span {
+    color: #09308c;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    position: relative;
+    width: fit-content;
+}
+
+.about-us-content span::after {
+    content: "";
+    position: absolute;
+    width: 45px;
+    height: 3px;
+    background-color: #d71920;
+    left: 0;
+    bottom: -9px;
+    border-radius: 10px;
+}
+
+.about-us-content h2 {
+    color: #172980;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-top: 8px;
+}
+
+.about-us-content p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.about-us-content ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.about-us-content ul li {
+    color: #333;
+    font-size: 16px;
+    position: relative;
+    padding-left: 25px;
+}
+
+.about-us-content ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 9px;
+    height: 9px;
+    background-color: #d71920;
+    border-radius: 50%;
+}
+
+.about-us-content button {
+    width: fit-content;
+    padding: 15px 38px;
+    margin-top: 8px;
+    background-color: #09308c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.about-us-content button:hover {
+    background-color: #d71920;
+    box-shadow: 0 5px 15px rgba(215, 25, 32, 0.2);
+}
+
+/* Productos Destacados */
+
+.featured-products {
+    background-color: #002c88;
+    padding: 100px 100px;
+    overflow: hidden;
+}
+
+.featured-products-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.featured-products-header span {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 12px;
+}
+
+.featured-products-header span::after {
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 3px;
+    background-color: #d71920;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+
+.featured-products-header h2 {
+    color: #fff;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.featured-products-header p {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.products-carousel {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products-track {
+    display: flex;
+    gap: 25px;
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+
+.product-card {
+    min-width: calc((100% - 50px) / 3);
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all .3s ease;
+}
+
+.product-card:hover {
+    border-color: #09308c;
+    box-shadow: 0 12px 30px rgba(9, 48, 140, .12);
+}
+
+.product-image {
+    height: 280px;
+    background-color: #f7f8fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.product-image img {
+    max-width: 90%;
+    max-height: 230px;
+    object-fit: contain;
+    transition: transform .35s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info span {
+    color: #d71920;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    color: #09308c;
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.product-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.product-info a {
+    color: #09308c;
+    font-size: 13px;
+    font-weight: 700;
+    transition: color .25s ease;
+}
+
+.product-info a:hover {
+    color: #d71920;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #09308c;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 2;
+    transition: all .25s ease;
+}
+
+.carousel-btn:hover {
+    background-color: #d71920;
+}
+
+.prev-btn {
+    left: -60px;
+}
+
+.next-btn {
+    right: -60px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 35px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: #ccd3e2;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background-color: #09308c;
+}
+
+

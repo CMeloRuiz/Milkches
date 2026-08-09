@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Roboto", sans-serif;
+}
+
+.header {
+    background-color: #fff;
+    height: 100px;
+    padding: 0 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.header nav ul li a {
+    position: relative;
+    color: #212121;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: color .3s ease;
+}
+
+.header nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: #172980;
+    transform: translateX(-50%);
+    transition: width .3s ease;
+}
+
+.header nav ul li a:hover {
+    color: #172980;
+}
+
+.header nav ul li a:hover::after {
+    width: 100%;
+}
+
+.header .contact-btn button {
+    padding: 15px 30px;
+    background-color: #172980;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
