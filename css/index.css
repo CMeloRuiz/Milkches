@@ -350,4 +350,151 @@
     background-color: #09308c;
 }
 
+/* Benefits */
+
+.benefits {
+    position: relative;
+    width: 100%;
+    background-color: #eeeeee;
+    padding: 70px;
+    display: grid;
+    grid-template-columns: 35% 30% 35%;
+    align-items: center;
+    overflow: hidden;
+}
+
+.benefits::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url('../assets/images/background-benefits.png');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    opacity: 0.35;
+    z-index: 0;
+}
+
+.benefits > * {
+    position: relative;
+    z-index: 1;
+}
+
+.benefits-left {
+    opacity: 0;
+    transform: translateX(-80px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.benefit-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #09308c;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(9, 48, 140, 0.15);
+}
+
+.benefit h3 {
+    margin: 0 0 6px;
+    color: #09308c;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+.benefit p {
+    margin: 0;
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.benefits-image {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: opacity 1.1s ease, transform 1.1s ease;
+}
+
+.benefits-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.benefits-right {
+    opacity: 0;
+    transform: translateX(80px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.benefits-intro span {
+    color: #d71920;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.benefits-intro h2 {
+    margin: 10px 0 15px;
+    color: #09308c;
+    font-size: 31px;
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.benefits-intro p {
+    margin: 0 0 32px;
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.milk-feature {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-left: 15px;
+    border-left: 3px solid #d71920;
+}
+
+.feature-number {
+    color: #09308c;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.milk-feature h3 {
+    margin: 0 0 6px;
+    color: #09308c;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.milk-feature p {
+    margin: 0;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.benefits.show .benefits-left,
+.benefits.show .benefits-image,
+.benefits.show .benefits-right {
+    opacity: 1;
+    transform: translate(0);
+}
+
 
