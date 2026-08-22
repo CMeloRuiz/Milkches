@@ -764,7 +764,7 @@ body {
         padding: 20px 40px 0;
     }
 
-    .nav-cta a {
+    .header nav ul li.nav-cta a {
         display: block;
         padding: 14px 20px;
         background-color: #172980;

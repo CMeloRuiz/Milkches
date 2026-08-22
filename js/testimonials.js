@@ -1,57 +1,82 @@
 const people = document.querySelectorAll('.testimonial-person');
 const reviews = document.querySelectorAll('.review-content');
 
+const total = people.length;
+
+/*
+   Rueda de testimonios: cada persona entra por arriba, pasa por el
+   centro (donde queda activa) y sale por abajo. El recorrido siempre
+   va hacia abajo; el salto de abajo hacia arriba se hace con el
+   elemento invisible para que no se vea el reposicionamiento.
+*/
+
+const SLOTS = {
+    arriba: { top: '5px', escala: 0.75, opacidad: '0.45', z: '2' },
+    centro: { top: '105px', escala: 1, opacidad: '1', z: '5' },
+    abajo: { top: '250px', escala: 0.75, opacidad: '0.45', z: '2' }
+};
+
+const DESVANECIDO = 450;
+
 let currentIndex = 0;
 
-function updateTestimonials() {
+function colocar(person, slot, animar) {
+    person.style.transition = animar ? '' : 'none';
+    person.style.top = slot.top;
+    person.style.opacity = slot.opacidad;
+    person.style.transform = 'scale(' + slot.escala + ')';
+    person.style.zIndex = slot.z;
+}
 
-    const total = people.length;
+// Al llegar abajo, la persona se desvanece, vuelve arriba sin animación
+// y reaparece: nunca se ve cruzar la tarjeta de vuelta.
+function reciclar(person) {
+
+    person.style.transition = 'opacity ' + (DESVANECIDO / 1000) + 's ease';
+    person.style.opacity = '0';
+
+    setTimeout(() => {
+        colocar(person, SLOTS.arriba, false);
+        person.style.opacity = '0';
+
+        // Fuerza el repintado para que el salto no se anime.
+        void person.offsetHeight;
+
+        person.style.transition = 'opacity .5s ease';
+        person.style.opacity = SLOTS.arriba.opacidad;
+    }, DESVANECIDO);
+}
+
+function updateTestimonials(inicial) {
 
     people.forEach((person, index) => {
 
-        person.classList.remove('active');
+        const posicion = (index - currentIndex + total) % total;
+        const slot = posicion === 0 ? 'centro' : (posicion === 1 ? 'arriba' : 'abajo');
+        const anterior = person.dataset.slot;
 
-        let position = (index - currentIndex + total) % total;
+        person.classList.toggle('active', slot === 'centro');
 
-        if (position === 0) {
-            person.style.top = '105px';
-            person.style.opacity = '1';
-            person.style.transform = 'scale(1)';
-            person.style.zIndex = '5';
-            person.classList.add('active');
-
-        } else if (position === 1) {
-            person.style.top = '250px';
-            person.style.opacity = '1';
-            person.style.transform = 'scale(0.75)';
-            person.style.zIndex = '2';
-
+        if (!inicial && anterior === 'abajo' && slot === 'arriba') {
+            reciclar(person);
         } else {
-            person.style.top = '5px';
-            person.style.opacity = '1';
-            person.style.transform = 'scale(0.75)';
-            person.style.zIndex = '2';
+            colocar(person, SLOTS[slot], !inicial);
         }
-    });
 
+        person.dataset.slot = slot;
+    });
 
     reviews.forEach((review, index) => {
-        review.classList.remove('active');
-
-        if (index === currentIndex) {
-            review.classList.add('active');
-        }
+        review.classList.toggle('active', index === currentIndex);
     });
-
-    currentIndex++;
-
-    if (currentIndex >= total) {
-        currentIndex = 0;
-    }
 }
 
-updateTestimonials();
+if (total) {
 
-setInterval(() => {
-    updateTestimonials();
-}, 3000);
+    updateTestimonials(true);
+
+    setInterval(() => {
+        currentIndex = (currentIndex + 1) % total;
+        updateTestimonials(false);
+    }, 3000);
+}
