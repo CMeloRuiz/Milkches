@@ -3,7 +3,11 @@ const nextBtn = document.querySelector('.next-btn');
 const prevBtn = document.querySelector('.prev-btn');
 
 const products = [...track.children];
-const cardWidth = products[0].offsetWidth + 25;
+
+// El ancho se calcula al vuelo para que el carrusel siga funcionando
+// cuando cambia el tamaño de la ventana (vistas tablet y móvil).
+const getCardWidth = () => products[0].offsetWidth + 25;
+
 
 products.forEach(product => {
     track.appendChild(product.cloneNode(true));
@@ -15,7 +19,7 @@ function moveNext() {
     currentPosition++;
 
     track.scrollTo({
-        left: currentPosition * cardWidth,
+        left: currentPosition * getCardWidth(),
         behavior: 'smooth'
     });
 
@@ -36,14 +40,14 @@ function movePrevious() {
     if (currentPosition === 0) {
         track.style.scrollBehavior = 'auto';
         currentPosition = products.length;
-        track.scrollLeft = currentPosition * cardWidth;
+        track.scrollLeft = currentPosition * getCardWidth();
 
         setTimeout(() => {
             track.style.scrollBehavior = 'smooth';
             currentPosition--;
             
             track.scrollBy({
-                left: -cardWidth,
+                left: -getCardWidth(),
                 behavior: 'smooth'
             });
         }, 50);
@@ -54,10 +58,17 @@ function movePrevious() {
     currentPosition--;
 
     track.scrollBy({
-        left: -cardWidth,
+        left: -getCardWidth(),
         behavior: 'smooth'
     });
 }
+
+window.addEventListener('resize', () => {
+    track.style.scrollBehavior = 'auto';
+    currentPosition = 0;
+    track.scrollLeft = 0;
+    track.style.scrollBehavior = 'smooth';
+});
 
 nextBtn.addEventListener('click', moveNext);
 

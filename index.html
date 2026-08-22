@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="MilkChes elabora productos lácteos frescos con calidad, tradición y dedicación para acompañar cada momento de tu día.">
         <link rel="stylesheet" href="./css/styles.css">
         <link rel="stylesheet" href="./css/index.css">
         <title>Milkches</title>
@@ -15,17 +16,23 @@
                         <img src="./assets/images/logo_milkches.png" alt="logo principal">
                     </a>
                 </div>
-                <nav>
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav">
                     <ul>
-                        <li><a href="#">INICIO</a></li>
-                        <li><a href="#">NOSOTROS</a></li>
-                        <li><a href="#">PRODUCTOS</a></li>
-                        <li><a href="#">PROYECTOS</a></li>
-                        <li><a href="#">BLOG</a></li>
+                        <li><a class="active" href="./index.html">INICIO</a></li>
+                        <li><a href="./nosotros.html">NOSOTROS</a></li>
+                        <li><a href="./productos.html">PRODUCTOS</a></li>
+                        <li><a href="./proyectos.html">PROYECTOS</a></li>
+                        <li><a href="./blog.html">BLOG</a></li>
+                        <li class="nav-cta"><a href="./contacto.html">CONTACTO</a></li>
                     </ul>
                 </nav>
                 <div class="contact-btn">
-                    <button>CONTACTO</button>
+                    <a href="./contacto.html">CONTACTO</a>
                 </div>
             </div>
         </header>
@@ -43,8 +50,8 @@
                             la mejor calidad para acompañar cada momento de tu día.
                         </p>
                         <div class="hero-buttons">
-                            <button class="products-btn">Productos</button>
-                            <button class="contact-btn">Contacto</button>
+                            <a class="products-btn" href="./productos.html">Productos</a>
+                            <a class="contact-btn" href="./contacto.html">Contacto</a>
                         </div>
                     </div>
 
@@ -65,7 +72,7 @@
                             <li>Productos frescos y confiables</li>
                             <li>Pasión por satisfacer a nuestros clientes</li>
                         </ul>
-                        <button>Conoce más</button>
+                        <a class="about-us-btn" href="./nosotros.html">Conoce más</a>
 
                     </div>
                 </div>
@@ -96,7 +103,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Mozzarella</h3>
                                 <p>Fresco, semigraso y semiduro.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#mozzarella">Ver producto</a>
                             </div>
                         </article>
 
@@ -108,7 +115,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Pera Tajado</h3>
                                 <p>Tradición y sabor en cada porción.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#pera-tajado">Ver producto</a>
                             </div>
                         </article>
 
@@ -120,7 +127,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Mozarella Tajado</h3>
                                 <p>Calidad que llega a tu mesa.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#mozzarella-tajado">Ver producto</a>
                             </div>
                         </article>
 
@@ -132,7 +139,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Doble Crema</h3>
                                 <p>Textura suave y sabor irresistible.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#doble-crema">Ver producto</a>
                             </div>
                         </article>
 
@@ -144,7 +151,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Doble Crema Tajado</h3>
                                 <p>Sabor y tradición en cada momento.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#doble-crema-tajado">Ver producto</a>
                             </div>
                         </article>
 
@@ -156,7 +163,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Pera Bloque</h3>
                                 <p>Elaborado pensando en tu familia.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#pera-bloque">Ver producto</a>
                             </div>
                         </article>
 
@@ -168,7 +175,7 @@
                                 <span>DESTACADO</span>
                                 <h3>Queso Campesino</h3>
                                 <p>Del campo a tu mesa.</p>
-                                <a href="#">Ver producto</a>
+                                <a href="./productos.html#queso-campesino">Ver producto</a>
                             </div>
                         </article>
 
@@ -220,14 +227,9 @@
                         </div>
                     </div>
                 </div>
-
-
-                
-
                 <div class="benefits-image">
                     <img src="./assets/images/glass-spilled.png" alt="Vaso de leche">
                 </div>
-
                 <div class="benefits-right">
                     <div class="benefit">
                         <div class="benefit-icon">✓</div>
@@ -250,14 +252,91 @@
                             <p>El sabor que acompaña a las familias.</p>
                         </div>
                     </div>
-                </div>
+                </div>               
+            </section>
 
-                
+            <section class="testimonials">
+                <div class="testimonials-background"></div>
+                <div class="testimonials-card">
+                    <div class="testimonials-header">
+                        <span>TESTIMONIOS</span>
+                        <h2>Lo que dicen<br>nuestros clientes</h2>
+                    </div>
+                    <div class="testimonials-content">
+                        <div class="testimonials-wheel">
+                            <div class="wheel-line"></div>
+                            <div class="testimonial-person active" data-index="0">
+                                <div class="person-image">
+                                    <img src="./assets/images/testimonial_1.jpg" alt="María González">
+                                </div>
+                                <div class="person-info">
+                                    <h3>María González</h3>
+                                    <div class="person-rating">
+                                        <span>★</span>
+                                        <small>5.0</small>
+                                        <p>/ 4 de Julio, 2026</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-person" data-index="1">
+                                <div class="person-image">
+                                    <img src="./assets/images/testimonial_2.jpg" alt="Carlos Rodríguez">
+                                </div>
+                                <div class="person-info">
+                                    <h3>Carlos Rodríguez</h3>
+                                    <div class="person-rating">
+                                        <span>★</span>
+                                        <small>4.9</small>
+                                        <p>/ 4 de Julio, 2026</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="testimonial-person" data-index="2">
+                                <div class="person-image">
+                                    <img src="./assets/images/testimonial_3.jpg" alt="Laura Martínez">
+                                </div>
+                                <div class="person-info">
+                                    <h3>Laura Martínez</h3>
+                                    <div class="person-rating">
+                                        <span>★</span>
+                                        <small>5.0</small>
+                                        <p>/ 4 de Julio, 2026</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-review">
+                            <span class="review-quote">“</span>
+                            <div class="review-content active">
+                                <p>
+                                    Los productos de MilkChes tienen un sabor increíble.
+                                    Se nota la calidad y el cuidado que hay detrás de
+                                    cada producto.
+                                </p>
+                            </div>
+                            <div class="review-content">
+                                <p>
+                                    El queso Doble Crema se ha convertido en uno de mis
+                                    favoritos. Excelente textura, sabor y calidad.
+                                </p>
+                            </div>
+                            <div class="review-content">
+                                <p>
+                                    Me encanta encontrar productos con ese sabor
+                                    tradicional que recuerda a los mejores momentos
+                                    en familia.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </section>
 
         </main>
+        <script src="./js/main.js"></script>
         <script src="./js/featured-products.js"></script>
         <script src="./js/home-benefits.js"></script>
+        <script src="./js/testimonials.js"></script>
 
         <footer class="footer">
             <div class="footer-wrapper">
@@ -271,26 +350,31 @@
                 <div class="footer-column">
                     <h3>Navegación</h3>
                     <ul>
-                        <li><a href="#">Inicio</a></li>
-                        <li><a href="#">Nosotros</a></li>
-                        <li><a href="#">Productos</a></li>
-                        <li><a href="#">Proyectos</a></li>
-                        <li><a href="#">Blog</a></li>
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
                     </ul>
                 </div>
                 <div class="footer-column">
                     <h3>Productos</h3>
                     <ul>
-                        <li><a href="#">Mozzarella</a></li>
-                        <li><a href="#">Queso Pera</a></li>
-                        <li><a href="#">Doble Crema</a></li>
-                        <li><a href="#">Queso Campesino</a></li>
+                        <li><a href="./productos.html#mozzarella">Mozzarella</a></li>
+                        <li><a href="./productos.html#pera-bloque">Queso Pera</a></li>
+                        <li><a href="./productos.html#doble-crema">Doble Crema</a></li>
+                        <li><a href="./productos.html#queso-campesino">Queso Campesino</a></li>
                     </ul>
                 </div>
                 <div class="footer-contact">
                     <h3>Contacto</h3>
-                    <p>Estamos para atenderte.</p>
-                    <a href="#">Contáctanos</a>
+                    <ul class="footer-contact-list">
+                        <li><a href="tel:+573133020808">+57 313 302 0808</a></li>
+                        <li><a href="mailto:info@milkches.com">info@milkches.com</a></li>
+                        <li>Cra 1, Villapinzón (Cundinamarca)</li>
+                    </ul>
+                    <a href="./contacto.html">Escríbenos</a>
                 </div>
             </div>
 

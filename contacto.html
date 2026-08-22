@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Contacta con MilkChes: escríbenos por el formulario, llámanos al +57 313 302 0808 o visítanos en Cra 1, Villapinzón (Cundinamarca).">
+        <link rel="stylesheet" href="./css/styles.css">
+        <link rel="stylesheet" href="./css/paginas.css">
+        <title>Contacto | MilkChes</title>
+    </head>
+    <body>
+        <header>
+            <div class="header">
+                <div class="logo">
+                    <a href="./index.html">
+                        <img src="./assets/images/logo_milkches.png" alt="logo principal">
+                    </a>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="./index.html">INICIO</a></li>
+                        <li><a href="./nosotros.html">NOSOTROS</a></li>
+                        <li><a href="./productos.html">PRODUCTOS</a></li>
+                        <li><a href="./proyectos.html">PROYECTOS</a></li>
+                        <li><a href="./blog.html">BLOG</a></li>
+                        <li class="nav-cta"><a href="./contacto.html">CONTACTO</a></li>
+                    </ul>
+                </nav>
+                <div class="contact-btn">
+                    <a class="active" href="./contacto.html">CONTACTO</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-hero">
+                <div class="page-hero-wrapper">
+                    <div class="page-hero-content">
+                        <div class="breadcrumb">
+                            <a href="./index.html">Inicio</a>
+                            <i>/</i>
+                            <strong>Contacto</strong>
+                        </div>
+                        <h1>Hablemos</h1>
+                        <p>
+                            ¿Quieres conocer nuestros productos, solicitar una cotización
+                            o resolver una duda? Escríbenos y te respondemos lo antes
+                            posible.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="contact-layout">
+
+                    <div class="contact-form-card reveal">
+                        <div class="section-head">
+                            <span>ESCRÍBENOS</span>
+                            <h2>Cuéntanos qué necesitas</h2>
+                        </div>
+
+                        <form class="contact-form" id="contactForm" novalidate>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nombre">Nombre completo *</label>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                                    <small class="form-error" data-error-for="nombre"></small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="correo">Correo electrónico *</label>
+                                    <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+                                    <small class="form-error" data-error-for="correo"></small>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="telefono">Teléfono <span>(opcional)</span></label>
+                                    <input type="tel" id="telefono" name="telefono" placeholder="300 000 0000">
+                                    <small class="form-error" data-error-for="telefono"></small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="asunto">Asunto *</label>
+                                    <select id="asunto" name="asunto" required>
+                                        <option value="">Selecciona una opción</option>
+                                        <option value="Información de productos">Información de productos</option>
+                                        <option value="Solicitud de cotización">Solicitud de cotización</option>
+                                        <option value="Distribución y ventas">Distribución y ventas</option>
+                                        <option value="Trabaja con nosotros">Trabaja con nosotros</option>
+                                        <option value="Otro">Otro</option>
+                                    </select>
+                                    <small class="form-error" data-error-for="asunto"></small>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos en qué podemos ayudarte" required></textarea>
+                                <small class="form-error" data-error-for="mensaje"></small>
+                            </div>
+
+                            <div class="form-group form-check">
+                                <input type="checkbox" id="politica" name="politica" required>
+                                <label for="politica">
+                                    Autorizo el tratamiento de mis datos personales para
+                                    recibir respuesta a esta solicitud. *
+                                </label>
+                                <small class="form-error" data-error-for="politica"></small>
+                            </div>
+
+                            <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+
+                            <p class="form-feedback" id="formFeedback" role="status"></p>
+                        </form>
+                    </div>
+
+                    <aside class="contact-aside">
+
+                        <article class="contact-card reveal delay-1">
+                            <div class="contact-card-icon">✆</div>
+                            <div>
+                                <h3>Teléfono</h3>
+                                <a href="tel:+573133020808">+57 313 302 0808</a>
+                                <p>Llámanos o escríbenos por WhatsApp.</p>
+                            </div>
+                        </article>
+
+                        <article class="contact-card reveal delay-2">
+                            <div class="contact-card-icon">✉</div>
+                            <div>
+                                <h3>Correo electrónico</h3>
+                                <a href="mailto:info@milkches.com">info@milkches.com</a>
+                                <p>Para cotizaciones y consultas comerciales.</p>
+                            </div>
+                        </article>
+
+                        <article class="contact-card reveal delay-3">
+                            <div class="contact-card-icon">⌂</div>
+                            <div>
+                                <h3>Dirección</h3>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Cra+1+Villapinz%C3%B3n+Cundinamarca" target="_blank" rel="noopener">
+                                    Cra 1, Villapinzón (Cundinamarca)
+                                </a>
+                                <p>Colombia.</p>
+                            </div>
+                        </article>
+
+                        <div class="contact-channels reveal delay-4">
+                            <h3>Canales directos</h3>
+                            <a class="btn btn-primary" href="https://wa.me/573133020808" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+                            <a class="btn btn-outline-dark" href="tel:+573133020808">Llamar ahora</a>
+                        </div>
+
+                    </aside>
+
+                </div>
+            </section>
+
+            <section class="section section-alt">
+                <div class="section-head center reveal">
+                    <span>DÓNDE ESTAMOS</span>
+                    <h2>Villapinzón, Cundinamarca</h2>
+                    <p>
+                        Nuestra sede está en Cra 1, Villapinzón. Si necesitas visitarnos,
+                        escríbenos antes para coordinar la visita.
+                    </p>
+                </div>
+                <div class="map-wrapper reveal">
+                    <iframe
+                        title="Ubicación de MilkChes en Villapinzón, Cundinamarca"
+                        src="https://www.google.com/maps?q=Villapinz%C3%B3n%2C%20Cundinamarca%2C%20Colombia&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen></iframe>
+                </div>
+                <div class="map-note reveal">
+                    <p><strong>Cra 1, Villapinzón (Cundinamarca)</strong>, Colombia</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Cra+1+Villapinz%C3%B3n+Cundinamarca" target="_blank" rel="noopener">Abrir en Google Maps</a>
+                </div>
+            </section>
+
+            <section class="cta-band">
+                <div class="cta-band-wrapper">
+                    <div>
+                        <h2>Conoce nuestro portafolio</h2>
+                        <p>
+                            Antes de escribirnos, echa un vistazo a los quesos que
+                            elaboramos y sus presentaciones.
+                        </p>
+                    </div>
+                    <div class="cta-band-actions">
+                        <a class="btn btn-light" href="./productos.html">Ver productos</a>
+                        <a class="btn btn-outline" href="./nosotros.html">Conócenos</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <div class="footer-wrapper">
+                <div class="footer-brand">
+                    <h2>MilkChes</h2>
+                    <p>
+                        Calidad, tradición y sabor en cada producto
+                        que llega a tu mesa.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Productos</h3>
+                    <ul>
+                        <li><a href="./productos.html#mozzarella">Mozzarella</a></li>
+                        <li><a href="./productos.html#pera-bloque">Queso Pera</a></li>
+                        <li><a href="./productos.html#doble-crema">Doble Crema</a></li>
+                        <li><a href="./productos.html#queso-campesino">Queso Campesino</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact-list">
+                        <li><a href="tel:+573133020808">+57 313 302 0808</a></li>
+                        <li><a href="mailto:info@milkches.com">info@milkches.com</a></li>
+                        <li>Cra 1, Villapinzón (Cundinamarca)</li>
+                    </ul>
+                    <a href="./contacto.html">Escríbenos</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MilkChes. Todos los derechos reservados.</p>
+                <div class="footer-social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./js/main.js"></script>
+        <script src="./js/contacto.js"></script>
+    </body>
+</html>

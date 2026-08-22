@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Blog de MilkChes: contenido sobre productos lácteos, calidad, conservación y preparaciones con nuestros quesos.">
+        <link rel="stylesheet" href="./css/styles.css">
+        <link rel="stylesheet" href="./css/paginas.css">
+        <title>Blog | MilkChes</title>
+    </head>
+    <body>
+        <header>
+            <div class="header">
+                <div class="logo">
+                    <a href="./index.html">
+                        <img src="./assets/images/logo_milkches.png" alt="logo principal">
+                    </a>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="./index.html">INICIO</a></li>
+                        <li><a href="./nosotros.html">NOSOTROS</a></li>
+                        <li><a href="./productos.html">PRODUCTOS</a></li>
+                        <li><a href="./proyectos.html">PROYECTOS</a></li>
+                        <li><a class="active" href="./blog.html">BLOG</a></li>
+                        <li class="nav-cta"><a href="./contacto.html">CONTACTO</a></li>
+                    </ul>
+                </nav>
+                <div class="contact-btn">
+                    <a href="./contacto.html">CONTACTO</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-hero">
+                <div class="page-hero-wrapper">
+                    <div class="page-hero-content">
+                        <div class="breadcrumb">
+                            <a href="./index.html">Inicio</a>
+                            <i>/</i>
+                            <strong>Blog</strong>
+                        </div>
+                        <h1>Blog MilkChes</h1>
+                        <p>
+                            Contenido sobre productos lácteos, calidad y preparaciones,
+                            escrito para quienes quieren aprovechar al máximo cada queso.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-head reveal">
+                    <span>DESTACADO</span>
+                    <h2>Lo más reciente</h2>
+                </div>
+
+                <article class="blog-featured reveal">
+                    <div class="blog-featured-media">
+                        <img src="./assets/images/collage-about-us-2.jpg" alt="Presentaciones de queso MilkChes">
+                    </div>
+                    <div class="blog-featured-body">
+                        <div class="post-meta">
+                            <span class="post-category">PRODUCTOS</span>
+                            <span class="post-date">12 de agosto, 2026</span>
+                        </div>
+                        <h2>Bloque o tajado: cómo elegir la presentación adecuada</h2>
+                        <p>
+                            No siempre es evidente cuál presentación conviene más. Repasamos
+                            en qué situaciones rinde mejor el queso en bloque y cuándo el
+                            formato tajado ahorra tiempo sin sacrificar sabor.
+                        </p>
+                        <a class="btn btn-primary" href="#">Leer artículo</a>
+                    </div>
+                </article>
+            </section>
+
+            <section class="section section-alt">
+                <div class="section-head center reveal">
+                    <span>ARTÍCULOS</span>
+                    <h2>Todo nuestro contenido</h2>
+                    <p>
+                        Filtra por categoría o busca directamente el tema que te interesa.
+                    </p>
+                </div>
+
+                <div class="blog-tools reveal">
+                    <div class="filters" id="blogFilters">
+                        <button class="filter-btn active" type="button" data-filter="todos">TODOS</button>
+                        <button class="filter-btn" type="button" data-filter="productos">PRODUCTOS</button>
+                        <button class="filter-btn" type="button" data-filter="calidad">CALIDAD</button>
+                        <button class="filter-btn" type="button" data-filter="recetas">RECETAS</button>
+                        <button class="filter-btn" type="button" data-filter="industria">INDUSTRIA</button>
+                    </div>
+                    <div class="blog-search">
+                        <label class="sr-only" for="blogSearch">Buscar artículos</label>
+                        <input type="search" id="blogSearch" placeholder="Buscar artículo...">
+                        <span>⌕</span>
+                    </div>
+                </div>
+
+                <div class="post-grid" id="postGrid">
+
+                    <article class="post-card reveal" data-category="productos">
+                        <div class="post-media contain">
+                            <img src="./assets/images/doblecrema.png" alt="Queso Doble Crema">
+                        </div>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span class="post-category">PRODUCTOS</span>
+                                <span class="post-date">5 de agosto, 2026</span>
+                            </div>
+                            <h3>Qué hace diferente al queso Doble Crema</h3>
+                            <p>
+                                Su textura suave y su comportamiento al calor lo convierten
+                                en uno de los favoritos. Te contamos por qué.
+                            </p>
+                            <a class="post-link" href="#">Leer más</a>
+                        </div>
+                    </article>
+
+                    <article class="post-card reveal delay-1" data-category="calidad">
+                        <div class="post-media contain">
+                            <img src="./assets/images/queso-mozarella.png" alt="Queso Mozzarella">
+                        </div>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span class="post-category">CALIDAD</span>
+                                <span class="post-date">28 de julio, 2026</span>
+                            </div>
+                            <h3>Cómo conservar el queso para mantener su frescura</h3>
+                            <p>
+                                Pequeños cuidados en casa marcan la diferencia en la
+                                duración y el sabor de un producto lácteo.
+                            </p>
+                            <a class="post-link" href="#">Leer más</a>
+                        </div>
+                    </article>
+
+                    <article class="post-card reveal delay-2" data-category="industria">
+                        <div class="post-media">
+                            <img src="./assets/images/collage-about-us-1.jpg" alt="Producción lechera">
+                        </div>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span class="post-category">INDUSTRIA</span>
+                                <span class="post-date">20 de julio, 2026</span>
+                            </div>
+                            <h3>Del campo a la mesa: el recorrido de la leche</h3>
+                            <p>
+                                Un vistazo general a las etapas que atraviesa la materia
+                                prima antes de convertirse en queso.
+                            </p>
+                            <a class="post-link" href="#">Leer más</a>
+                        </div>
+                    </article>
+
+                    <article class="post-card reveal" data-category="recetas">
+                        <div class="post-media contain">
+                            <img src="./assets/images/queso-mozarella-tajado.png" alt="Queso Mozzarella tajado">
+                        </div>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span class="post-category">RECETAS</span>
+                                <span class="post-date">12 de julio, 2026</span>
+                            </div>
+                            <h3>Tres preparaciones sencillas con Mozzarella</h3>
+                            <p>
+                                Ideas rápidas para aprovechar el queso tajado en el día a
+                                día, sin complicaciones en la cocina.
+                            </p>
+                            <a class="post-link" href="#">Leer más</a>
+                        </div>
+                    </article>
+
+                    <article class="post-card reveal delay-1" data-category="calidad">
+                        <div class="post-media contain">
+                            <img src="./assets/images/glass-spilled.png" alt="Vaso de leche">
+                        </div>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span class="post-category">CALIDAD</span>
+                                <span class="post-date">4 de julio, 2026</span>
+                            </div>
+                            <h3>El papel del control de calidad en un producto lácteo</h3>
+                            <p>
+                                Por qué revisar cada etapa del proceso es lo que permite
+                                mantener un sabor constante en el tiempo.
+                            </p>
+                            <a class="post-link" href="#">Leer más</a>
+                        </div>
+                    </article>
+
+                    <article class="post-card reveal delay-2" data-category="recetas">
+                        <div class="post-media contain">
+                            <img src="./assets/images/queso-campesino.png" alt="Queso Campesino">
+                        </div>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span class="post-category">RECETAS</span>
+                                <span class="post-date">26 de junio, 2026</span>
+                            </div>
+                            <h3>Queso Campesino: un clásico para el desayuno</h3>
+                            <p>
+                                Suave y fresco, combina con preparaciones simples que
+                                nunca pasan de moda en la mesa.
+                            </p>
+                            <a class="post-link" href="#">Leer más</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="empty-state" id="postEmpty">
+                    <h3>No encontramos artículos</h3>
+                    <p>Prueba con otra búsqueda o selecciona una categoría diferente.</p>
+                </div>
+            </section>
+
+            <section class="cta-band">
+                <div class="cta-band-wrapper">
+                    <div>
+                        <h2>Recibe nuestros próximos artículos</h2>
+                        <p>
+                            Déjanos tu correo y te avisamos cuando publiquemos contenido
+                            nuevo sobre nuestros productos.
+                        </p>
+                        <form class="newsletter-form" id="newsletterForm" novalidate>
+                            <label class="sr-only" for="newsletterEmail">Correo electrónico</label>
+                            <input type="email" id="newsletterEmail" placeholder="tucorreo@ejemplo.com" required>
+                            <button class="btn btn-light" type="submit">Suscribirme</button>
+                        </form>
+                        <p class="newsletter-message" id="newsletterMessage" role="status"></p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <div class="footer-wrapper">
+                <div class="footer-brand">
+                    <h2>MilkChes</h2>
+                    <p>
+                        Calidad, tradición y sabor en cada producto
+                        que llega a tu mesa.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Productos</h3>
+                    <ul>
+                        <li><a href="./productos.html#mozzarella">Mozzarella</a></li>
+                        <li><a href="./productos.html#pera-bloque">Queso Pera</a></li>
+                        <li><a href="./productos.html#doble-crema">Doble Crema</a></li>
+                        <li><a href="./productos.html#queso-campesino">Queso Campesino</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact-list">
+                        <li><a href="tel:+573133020808">+57 313 302 0808</a></li>
+                        <li><a href="mailto:info@milkches.com">info@milkches.com</a></li>
+                        <li>Cra 1, Villapinzón (Cundinamarca)</li>
+                    </ul>
+                    <a href="./contacto.html">Escríbenos</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MilkChes. Todos los derechos reservados.</p>
+                <div class="footer-social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./js/main.js"></script>
+        <script src="./js/blog.js"></script>
+    </body>
+</html>

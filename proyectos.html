@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Proyectos e iniciativas de MilkChes: portafolio, calidad, abastecimiento y marca. Conoce en qué estamos trabajando.">
+        <link rel="stylesheet" href="./css/styles.css">
+        <link rel="stylesheet" href="./css/paginas.css">
+        <title>Proyectos | MilkChes</title>
+    </head>
+    <body>
+        <header>
+            <div class="header">
+                <div class="logo">
+                    <a href="./index.html">
+                        <img src="./assets/images/logo_milkches.png" alt="logo principal">
+                    </a>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="./index.html">INICIO</a></li>
+                        <li><a href="./nosotros.html">NOSOTROS</a></li>
+                        <li><a href="./productos.html">PRODUCTOS</a></li>
+                        <li><a class="active" href="./proyectos.html">PROYECTOS</a></li>
+                        <li><a href="./blog.html">BLOG</a></li>
+                        <li class="nav-cta"><a href="./contacto.html">CONTACTO</a></li>
+                    </ul>
+                </nav>
+                <div class="contact-btn">
+                    <a href="./contacto.html">CONTACTO</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-hero">
+                <div class="page-hero-wrapper">
+                    <div class="page-hero-content">
+                        <div class="breadcrumb">
+                            <a href="./index.html">Inicio</a>
+                            <i>/</i>
+                            <strong>Proyectos</strong>
+                        </div>
+                        <h1>Proyectos e iniciativas</h1>
+                        <p>
+                            Crecer con dedicación también significa trabajar de forma
+                            constante en mejorar lo que hacemos. Estas son las iniciativas
+                            que hoy impulsan a MilkChes.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-head center reveal">
+                    <span>EN QUÉ TRABAJAMOS</span>
+                    <h2>Iniciativas que hacen crecer la marca</h2>
+                    <p>
+                        Cada proyecto responde a un objetivo concreto: mejorar el producto,
+                        reforzar la calidad o acercarnos más a quienes nos eligen.
+                    </p>
+                </div>
+
+                <div class="filters reveal" id="projectFilters">
+                    <button class="filter-btn active" type="button" data-filter="todos">TODOS</button>
+                    <button class="filter-btn" type="button" data-filter="en-curso">EN CURSO</button>
+                    <button class="filter-btn" type="button" data-filter="finalizado">FINALIZADOS</button>
+                </div>
+
+                <div class="project-grid" id="projectGrid">
+
+                    <article class="project-card reveal" data-state="en-curso">
+                        <div class="project-media contain">
+                            <span class="project-state en-curso">EN CURSO</span>
+                            <img src="./assets/images/queso-mozarella.png" alt="Ampliación del portafolio de quesos">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-area">PORTAFOLIO</span>
+                            <h3>Ampliación del portafolio de quesos</h3>
+                            <p>
+                                Trabajamos en sumar nuevas opciones a nuestra línea de
+                                quesos, manteniendo el mismo estándar de calidad que
+                                caracteriza a los productos actuales.
+                            </p>
+                            <ul class="project-points">
+                                <li>Exploración de nuevas variedades</li>
+                                <li>Pruebas de sabor y textura</li>
+                                <li>Definición de presentaciones</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal delay-1" data-state="finalizado">
+                        <div class="project-media contain">
+                            <span class="project-state finalizado">FINALIZADO</span>
+                            <img src="./assets/images/doblecrema-tajado.png" alt="Línea de presentaciones tajadas">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-area">PRODUCTO</span>
+                            <h3>Línea de presentaciones tajadas</h3>
+                            <p>
+                                Incorporamos el formato tajado a nuestros quesos para
+                                ofrecer porciones listas para servir, sin perder el sabor
+                                de la presentación tradicional.
+                            </p>
+                            <ul class="project-points">
+                                <li>Formato tajado en Mozzarella, Pera y Doble Crema</li>
+                                <li>Porciones uniformes para servicio diario</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-state="en-curso">
+                        <div class="project-media">
+                            <span class="project-state en-curso">EN CURSO</span>
+                            <img src="./assets/images/collage-about-us-2.jpg" alt="Fortalecimiento del control de calidad">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-area">CALIDAD</span>
+                            <h3>Fortalecimiento del control de calidad</h3>
+                            <p>
+                                Reforzamos las revisiones de nuestros procesos para que
+                                cada lote conserve la misma textura, el mismo sabor y la
+                                misma frescura.
+                            </p>
+                            <ul class="project-points">
+                                <li>Revisión de puntos críticos del proceso</li>
+                                <li>Estandarización de criterios por producto</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal delay-1" data-state="en-curso">
+                        <div class="project-media">
+                            <span class="project-state en-curso">EN CURSO</span>
+                            <img src="./assets/images/collage-about-us-1.jpg" alt="Trabajo cercano con productores de leche">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-area">ABASTECIMIENTO</span>
+                            <h3>Trabajo cercano con productores de leche</h3>
+                            <p>
+                                Un buen queso empieza por una buena materia prima. Por eso
+                                cuidamos la relación con quienes nos proveen la leche que
+                                da origen a cada producto.
+                            </p>
+                            <ul class="project-points">
+                                <li>Selección cuidadosa de la materia prima</li>
+                                <li>Acompañamiento continuo a los proveedores</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-state="finalizado">
+                        <div class="project-media">
+                            <span class="project-state finalizado">FINALIZADO</span>
+                            <img src="./assets/images/about-us-bg-6.png" alt="Renovación de la identidad de marca">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-area">MARCA</span>
+                            <h3>Renovación de la identidad visual</h3>
+                            <p>
+                                Actualizamos la imagen de MilkChes para reflejar mejor lo
+                                que somos: una marca cercana, con tradición y con productos
+                                en los que se puede confiar.
+                            </p>
+                            <ul class="project-points">
+                                <li>Aplicación de la identidad en empaques</li>
+                                <li>Unificación del lenguaje visual de la marca</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal delay-1" data-state="en-curso">
+                        <div class="project-media contain">
+                            <span class="project-state en-curso">EN CURSO</span>
+                            <img src="./assets/images/glass-spilled.png" alt="Presencia digital de MilkChes">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-area">DIGITAL</span>
+                            <h3>Presencia digital de MilkChes</h3>
+                            <p>
+                                Estamos construyendo los canales que nos permiten dar a
+                                conocer nuestros productos y responder de forma más
+                                directa a quienes nos buscan.
+                            </p>
+                            <ul class="project-points">
+                                <li>Sitio web con el portafolio completo</li>
+                                <li>Contenido informativo sobre nuestros productos</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="empty-state" id="projectEmpty">
+                    <h3>No hay proyectos en este estado</h3>
+                    <p>Selecciona otra opción o vuelve a "Todos" para ver todas las iniciativas.</p>
+                </div>
+            </section>
+
+            <section class="section section-alt">
+                <div class="section-head center reveal">
+                    <span>CÓMO TRABAJAMOS</span>
+                    <h2>El camino de cada iniciativa</h2>
+                    <p>
+                        Antes de que un proyecto llegue al producto final, recorre
+                        cuatro etapas que nos ayudan a hacer las cosas bien.
+                    </p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <span>ETAPA 01</span>
+                        <h3>Identificamos la necesidad</h3>
+                        <p>
+                            Escuchamos a nuestros clientes y revisamos nuestros procesos
+                            para detectar dónde podemos mejorar o qué hace falta.
+                        </p>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <span>ETAPA 02</span>
+                        <h3>Planeamos el trabajo</h3>
+                        <p>
+                            Definimos el objetivo, los recursos necesarios y los criterios
+                            con los que vamos a evaluar el resultado.
+                        </p>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <span>ETAPA 03</span>
+                        <h3>Ejecutamos y probamos</h3>
+                        <p>
+                            Llevamos la idea a la práctica y la sometemos a prueba, ajustando
+                            lo que sea necesario antes de continuar.
+                        </p>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <span>ETAPA 04</span>
+                        <h3>Damos seguimiento</h3>
+                        <p>
+                            Una vez implementado, revisamos que el resultado se mantenga
+                            en el tiempo y que aporte valor real al producto.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-band">
+                <div class="cta-band-wrapper">
+                    <div>
+                        <h2>¿Quieres trabajar con nosotros?</h2>
+                        <p>
+                            Si tienes una propuesta o quieres conocer más sobre alguna de
+                            nuestras iniciativas, escríbenos y conversamos.
+                        </p>
+                    </div>
+                    <div class="cta-band-actions">
+                        <a class="btn btn-light" href="./contacto.html">Contáctanos</a>
+                        <a class="btn btn-outline" href="./productos.html">Ver productos</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <div class="footer-wrapper">
+                <div class="footer-brand">
+                    <h2>MilkChes</h2>
+                    <p>
+                        Calidad, tradición y sabor en cada producto
+                        que llega a tu mesa.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Productos</h3>
+                    <ul>
+                        <li><a href="./productos.html#mozzarella">Mozzarella</a></li>
+                        <li><a href="./productos.html#pera-bloque">Queso Pera</a></li>
+                        <li><a href="./productos.html#doble-crema">Doble Crema</a></li>
+                        <li><a href="./productos.html#queso-campesino">Queso Campesino</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact-list">
+                        <li><a href="tel:+573133020808">+57 313 302 0808</a></li>
+                        <li><a href="mailto:info@milkches.com">info@milkches.com</a></li>
+                        <li>Cra 1, Villapinzón (Cundinamarca)</li>
+                    </ul>
+                    <a href="./contacto.html">Escríbenos</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MilkChes. Todos los derechos reservados.</p>
+                <div class="footer-social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./js/main.js"></script>
+        <script src="./js/proyectos.js"></script>
+    </body>
+</html>

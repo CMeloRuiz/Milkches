@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Portafolio de productos lácteos MilkChes: Mozzarella, Queso Pera, Doble Crema y Queso Campesino en presentación de bloque y tajado.">
+        <link rel="stylesheet" href="./css/styles.css">
+        <link rel="stylesheet" href="./css/paginas.css">
+        <title>Productos | MilkChes</title>
+    </head>
+    <body>
+        <header>
+            <div class="header">
+                <div class="logo">
+                    <a href="./index.html">
+                        <img src="./assets/images/logo_milkches.png" alt="logo principal">
+                    </a>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav">
+                    <ul>
+                        <li><a href="./index.html">INICIO</a></li>
+                        <li><a href="./nosotros.html">NOSOTROS</a></li>
+                        <li><a class="active" href="./productos.html">PRODUCTOS</a></li>
+                        <li><a href="./proyectos.html">PROYECTOS</a></li>
+                        <li><a href="./blog.html">BLOG</a></li>
+                        <li class="nav-cta"><a href="./contacto.html">CONTACTO</a></li>
+                    </ul>
+                </nav>
+                <div class="contact-btn">
+                    <a href="./contacto.html">CONTACTO</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="page-hero">
+                <div class="page-hero-wrapper">
+                    <div class="page-hero-content">
+                        <div class="breadcrumb">
+                            <a href="./index.html">Inicio</a>
+                            <i>/</i>
+                            <strong>Productos</strong>
+                        </div>
+                        <h1>Nuestros productos</h1>
+                        <p>
+                            Un portafolio de quesos elaborados con calidad y tradición,
+                            disponible en presentación de bloque y tajado para adaptarse
+                            a cada preparación.
+                        </p>
+                    </div>
+                    <div class="page-hero-media">
+                        <img src="./assets/images/productos_hero_milkches.png" alt="Productos lácteos MilkChes">
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-head center reveal">
+                    <span>PORTAFOLIO</span>
+                    <h2>El sabor que nos representa</h2>
+                    <p>
+                        Filtra por presentación para encontrar más rápido el producto
+                        que estás buscando.
+                    </p>
+                </div>
+
+                <div class="filters reveal" id="productFilters">
+                    <button class="filter-btn active" type="button" data-filter="todos">TODOS</button>
+                    <button class="filter-btn" type="button" data-filter="bloque">BLOQUE</button>
+                    <button class="filter-btn" type="button" data-filter="tajado">TAJADO</button>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+
+                    <article class="product-item reveal" id="mozzarella" data-category="bloque">
+                        <div class="product-item-media">
+                            <span class="product-tag">BLOQUE</span>
+                            <img src="./assets/images/queso-mozarella.png" alt="Queso Mozzarella en bloque">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Mozzarella</h3>
+                            <p>
+                                Fresco, semigraso y semiduro. Un queso versátil que
+                                acompaña bien tanto preparaciones al horno como platos
+                                del día a día.
+                            </p>
+                            <ul class="product-features">
+                                <li>Bloque</li>
+                                <li>Ideal para gratinar</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                    <article class="product-item reveal delay-1" id="mozzarella-tajado" data-category="tajado">
+                        <div class="product-item-media">
+                            <span class="product-tag">TAJADO</span>
+                            <img src="./assets/images/queso-mozarella-tajado.png" alt="Queso Mozzarella tajado">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Mozzarella Tajado</h3>
+                            <p>
+                                Calidad que llega a tu mesa en porciones listas para usar,
+                                pensadas para ahorrar tiempo sin renunciar al sabor.
+                            </p>
+                            <ul class="product-features">
+                                <li>Tajado</li>
+                                <li>Listo para servir</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                    <article class="product-item reveal delay-2" id="doble-crema" data-category="bloque">
+                        <div class="product-item-media">
+                            <span class="product-tag">BLOQUE</span>
+                            <img src="./assets/images/doblecrema.png" alt="Queso Doble Crema en bloque">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Doble Crema</h3>
+                            <p>
+                                Textura suave y sabor irresistible. Uno de los favoritos
+                                por su consistencia y por lo bien que responde al calor.
+                            </p>
+                            <ul class="product-features">
+                                <li>Bloque</li>
+                                <li>Para asar o freír</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                    <article class="product-item reveal" id="doble-crema-tajado" data-category="tajado">
+                        <div class="product-item-media">
+                            <span class="product-tag">TAJADO</span>
+                            <img src="./assets/images/doblecrema-tajado.png" alt="Queso Doble Crema tajado">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Doble Crema Tajado</h3>
+                            <p>
+                                Sabor y tradición en cada momento, en tajadas uniformes
+                                que facilitan el servicio y el porcionado.
+                            </p>
+                            <ul class="product-features">
+                                <li>Tajado</li>
+                                <li>Listo para servir</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                    <article class="product-item reveal delay-1" id="pera-bloque" data-category="bloque">
+                        <div class="product-item-media">
+                            <span class="product-tag">BLOQUE</span>
+                            <img src="./assets/images/pera-bloque.png" alt="Queso Pera en bloque">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Queso Pera Bloque</h3>
+                            <p>
+                                Elaborado pensando en tu familia. Un clásico de mesa que
+                                mantiene el sabor tradicional que muchos reconocen.
+                            </p>
+                            <ul class="product-features">
+                                <li>Bloque</li>
+                                <li>Para picadas</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                    <article class="product-item reveal delay-2" id="pera-tajado" data-category="tajado">
+                        <div class="product-item-media">
+                            <span class="product-tag">TAJADO</span>
+                            <img src="./assets/images/queso-pera.png" alt="Queso Pera tajado">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Queso Pera Tajado</h3>
+                            <p>
+                                Tradición y sabor en cada porción, con la practicidad de
+                                una presentación lista para servir.
+                            </p>
+                            <ul class="product-features">
+                                <li>Tajado</li>
+                                <li>Listo para servir</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                    <article class="product-item reveal" id="queso-campesino" data-category="bloque">
+                        <div class="product-item-media">
+                            <span class="product-tag">BLOQUE</span>
+                            <img src="./assets/images/queso-campesino.png" alt="Queso Campesino en bloque">
+                        </div>
+                        <div class="product-item-body">
+                            <h3>Queso Campesino</h3>
+                            <p>
+                                Del campo a tu mesa. Un queso fresco de sabor suave, pensado
+                                para acompañar desayunos y preparaciones sencillas.
+                            </p>
+                            <ul class="product-features">
+                                <li>Bloque</li>
+                                <li>Para desayunos</li>
+                            </ul>
+                            <a class="product-link" href="./contacto.html">Solicitar información</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="empty-state" id="productEmpty">
+                    <h3>No hay productos en esta categoría</h3>
+                    <p>Prueba con otra presentación o vuelve a "Todos" para ver el portafolio completo.</p>
+                </div>
+            </section>
+
+            <section class="section section-alt">
+                <div class="section-head center reveal">
+                    <span>PRESENTACIONES</span>
+                    <h2>Dos formatos, un mismo estándar</h2>
+                    <p>
+                        Cada producto se trabaja para conservar la misma calidad,
+                        sin importar la presentación que elijas.
+                    </p>
+                </div>
+                <div class="card-grid cols-2">
+                    <article class="info-card reveal">
+                        <div class="info-card-icon">▣</div>
+                        <h3>Bloque</h3>
+                        <p>
+                            Pensado para quienes prefieren porcionar según la ocasión.
+                            Es la presentación más versátil para cocinar, rallar o
+                            servir en distintos tamaños.
+                        </p>
+                    </article>
+                    <article class="info-card reveal delay-1">
+                        <div class="info-card-icon">≡</div>
+                        <h3>Tajado</h3>
+                        <p>
+                            Porciones uniformes listas para usar. Facilita el servicio
+                            diario y el armado rápido de preparaciones sin pasos
+                            adicionales.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section section-sketch">
+                <div class="section-head center reveal">
+                    <span>POR QUÉ ELEGIRNOS</span>
+                    <h2>Lo que encuentras en cada producto</h2>
+                </div>
+                <div class="card-grid cols-3">
+                    <article class="info-card reveal">
+                        <div class="info-card-icon">✓</div>
+                        <h3>Calidad constante</h3>
+                        <p>
+                            Procesos cuidadosamente seleccionados para que el resultado
+                            se mantenga igual en cada lote.
+                        </p>
+                    </article>
+                    <article class="info-card reveal delay-1">
+                        <div class="info-card-icon">✦</div>
+                        <h3>Variedad de sabores</h3>
+                        <p>
+                            Mozzarella, Pera, Doble Crema y Campesino, para cubrir
+                            distintos gustos y preparaciones.
+                        </p>
+                    </article>
+                    <article class="info-card reveal delay-2">
+                        <div class="info-card-icon">◈</div>
+                        <h3>Tradición y experiencia</h3>
+                        <p>
+                            El sabor que acompaña a las familias, elaborado con la
+                            dedicación de quienes conocen el oficio.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="cta-band">
+                <div class="cta-band-wrapper">
+                    <div>
+                        <h2>¿Necesitas más información?</h2>
+                        <p>
+                            Cuéntanos qué producto te interesa y con gusto te
+                            orientamos sobre presentaciones y disponibilidad.
+                        </p>
+                    </div>
+                    <div class="cta-band-actions">
+                        <a class="btn btn-light" href="./contacto.html">Contáctanos</a>
+                        <a class="btn btn-outline" href="./nosotros.html">Conócenos</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <div class="footer-wrapper">
+                <div class="footer-brand">
+                    <h2>MilkChes</h2>
+                    <p>
+                        Calidad, tradición y sabor en cada producto
+                        que llega a tu mesa.
+                    </p>
+                </div>
+                <div class="footer-column">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./nosotros.html">Nosotros</a></li>
+                        <li><a href="./productos.html">Productos</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Productos</h3>
+                    <ul>
+                        <li><a href="./productos.html#mozzarella">Mozzarella</a></li>
+                        <li><a href="./productos.html#pera-bloque">Queso Pera</a></li>
+                        <li><a href="./productos.html#doble-crema">Doble Crema</a></li>
+                        <li><a href="./productos.html#queso-campesino">Queso Campesino</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact-list">
+                        <li><a href="tel:+573133020808">+57 313 302 0808</a></li>
+                        <li><a href="mailto:info@milkches.com">info@milkches.com</a></li>
+                        <li>Cra 1, Villapinzón (Cundinamarca)</li>
+                    </ul>
+                    <a href="./contacto.html">Escríbenos</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 MilkChes. Todos los derechos reservados.</p>
+                <div class="footer-social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./js/main.js"></script>
+        <script src="./js/productos.js"></script>
+    </body>
+</html>
